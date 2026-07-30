@@ -651,7 +651,7 @@ header.scrolled {
         grid-template-columns: 1fr;
         min-height: auto;
         background-image: url('../images/hero-background-mobile.webp');
-        background-position: center 30%;
+        background-position: center top;
         background-size: cover;
     }
     .hero-left {
@@ -672,8 +672,8 @@ header.scrolled {
         grid-template-columns: repeat(2, 1fr);
     }
     .logo-img {
-        height: 27px;
-        max-width: 180px;
+        height: 31px;
+        max-width: 207px;
     }
 }
 
